@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM golang:bookworm@sha256:00eccd446e023d3cd9566c25a6e6a02b90db3e1e0bbe26a48fc29cd96e800901 AS builder
+FROM --platform=$BUILDPLATFORM golang:bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f AS builder
 ARG TARGETARCH
 ARG VERSION=unknown
 
